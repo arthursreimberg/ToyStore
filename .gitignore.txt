@@ -1,0 +1,78 @@
+## Ignore do Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Diretórios de build
+bin/
+obj/
+out/
+
+## Arquivos temporários e de cache
+*.log
+*.tlog
+*.cache
+*.pdb
+*.ilk
+*.tmp
+
+## Arquivos de pacotes NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Arquivos de publicação
+App_Data/
+App_Start/BundleConfig.cs
+App_Start/FilterConfig.cs
+App_Start/RouteConfig.cs
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Arquivos do IIS Express
+*.vspscc
+*.vssscc
+*.dbmdl
+*.dbml
+*.msscci
+
+## Banco de dados local
+*.mdf
+*.ldf
+
+## Arquivos do Rider (caso use JetBrains)
+.idea/
+
+## Configurações do sistema operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Logs do sistema
+*.log
+
+## Arquivos de backup
+*~
+*.bak
+*.old
+*.orig
+*.swp
+
+## Testes
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+## Configurações de ambiente (segredos)
+appsettings.Development.json
+secrets.json
+
+## node_module_
